@@ -1,0 +1,48 @@
+me├── addfunc.py
+├── additems.py
+├── add.py
+├── alarm.py
+├── automate
+│   ├── addresses.csv
+│   ├── airtravel.csv
+│   ├── biostats.csv
+│   ├── biostats.py
+│   ├── cities.csv
+│   ├── cities.py
+│   ├── crash_catalonia.csv
+│   ├── dataread.py
+│   ├── dat.csv
+│   ├── deniro.csv
+│   ├── one.ipynb
+│   ├── out.csv
+│   ├── pcg64-testset-2.csv
+│   ├── readaddresses.py
+│   ├── readCsvFile.py
+│   ├── readcsv.py
+│   ├── sheets
+│   │   ├── june.ods
+│   │   ├── one.ods
+│   │   ├── sale.ods
+│   │   ├── three.ods
+│   │   └── two.ods
+│   ├── tasks.md
+│   ├── temp.ipynb
+│   └── two.ipynb
+├── count.py
+├── delay.py
+├── demo.txt
+├── dictionaries
+│   ├── addtoDictionary.py
+│   ├── businessData.csv
+│   ├── csvread.py
+│   ├── data.csv
+│   ├── dictOne.py
+│   ├── readBusiness.py
+│   ├── readCsv.py
+│   ├── readweatherData.py
+│   └── weatherdata.csv
+├── hello.py
+├── newsum.py
+└── set.py
+
+4 directories, 43 files
